@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rate Limiter Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='css/styles.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Rate Limiter Demo</h1>
+    <p class="subtitle">Click the button to call the <code>/limited</code> endpoint.</p>
+
+    <button id="ping-btn" type="button">Ping</button>
+    <p id="result" class="result">Waiting for action...</p>
+  </main>
+
+  <script src="{{ url_for('static', path='js/app.js') }}"></script>
+</body>
+</html>
