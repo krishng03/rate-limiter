@@ -1,2 +1,3 @@
-# Objective
-A small project which leverages redis for rate limiting api, uses fastapi as backend
+This project demonstrates a simple IP-based rate limiter built with FastAPI and Redis. It exposes a protected endpoint at `/limited` and increments a Redis counter per client IP using a time window strategy. If a client exceeds the configured request limit within the window, the API responds with HTTP 429 and a message that includes the remaining retry time from Redis TTL.
+
+The application is structured with a lightweight separation of concerns: routing in `app/routes.py`, core limiting logic in `app/rate_limiter.py`, and Redis helper operations in `app/redis/service.py`. It also includes a small frontend page served through Jinja templates and static assets to help test the behavior interactively during local development.
